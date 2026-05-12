@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tunisie Télécom - Landing Animation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="grid"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-text">Tunisie Télécom</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#offres" class="nav-link">Offres</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <button class="btn btn-primary" type="button" id="openModalBtn">Espace client</button>
+    </nav>
+
+    <button class="hamburger" type="button" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="kicker">Réseaux mobiles • Internet • Fibre</p>
+          <h1>
+            Connectez-vous à la Tunisie,
+            <span class="accent">avec puissance</span>
+          </h1>
+          <p class="lead">
+            Une landing page moderne avec animations fluides : particules, compteur,
+            transitions et micro-interactions.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#offres">Découvrir les offres</a>
+            <a class="btn btn-ghost" href="#services">Voir les services</a>
+          </div>
+
+          <div class="stats" aria-label="Statistiques">
+            <div class="stat">
+              <div class="stat-value" data-count="120">0</div>
+              <div class="stat-label">Villes couvertes</div>
+            </div>
+            <div class="stat">
+              <div class="stat-value" data-count="5">0</div>
+              <div class="stat-label">Réseaux 5G/4G</div>
+            </div>
+            <div class="stat">
+              <div class="stat-value" data-count="1.2">0</div>
+              <div class="stat-label">Gbps (fibre)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <canvas id="particles" aria-hidden="true"></canvas>
+
+          <div class="device" aria-hidden="true">
+            <div class="device-top">
+              <div class="signal">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="chip">TT</div>
+            </div>
+            <div class="device-screen">
+              <div class="pulse-ring"></div>
+              <div class="screen-lines">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="speed">
+                <div class="speed-label">Débit</div>
+                <div class="speed-value" id="speedValue">720</div>
+                <div class="speed-unit">Mbps</div>
+              </div>
+            </div>
+            <div class="device-bottom">
+              <div class="progress">
+                <span class="bar" id="progressBar"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Fibre</span>
+          <span>Mobile</span>
+          <span>Internet</span>
+          <span>Support</span>
+          <span>Fibre</span>
+          <span>Mobile</span>
+          <span>Internet</span>
+          <span>Support</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="offres">
+      <div class="section-head">
+        <h2>Nos offres</h2>
+        <p>Choisissez un forfait adapté à votre usage.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">📶</div>
+          <h3>Forfait Mobile+</h3>
+          <p>Appels, data et options flexibles. Conçu pour bouger.</p>
+          <div class="price">à partir de <strong>18 DT</strong></div>
+          <a class="btn btn-small btn-primary" href="#contact">Souscrire</a>
+        </article>
+
+        <article class="card highlighted">
+          <div class="card-badge">Best value</div>
+          <div class="card-icon">🌐</div>
+          <h3>Internet Fibre</h3>
+          <p>Navigation rapide, streaming fluide et faible latence.</p>
+          <div class="price">à partir de <strong>49 DT</strong></div>
+          <a class="btn btn-small btn-primary" href="#contact">Demander</a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🏢</div>
+          <h3>Solutions Entreprises</h3>
+          <p>Connectivité et services managés pour votre activité.</p>
+          <div class="price">sur mesure</div>
+          <a class="btn btn-small btn-ghost" href="#contact">Contact</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="services">
+      <div class="section-head">
+        <h2>Services</h2>
+        <p>Support, installation et suivi — simple et rapide.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-num">01</div>
+          <h3>Activation & suivi</h3>
+          <p>Une expérience fluide du branchement au premier test.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-num">02</div>
+          <h3>Assistance</h3>
+          <p>Des conseils rapides et des solutions pour chaque cas.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-num">03</div>
+          <h3>Sécurité</h3>
+          <p>Protection et bonnes pratiques pour vos connexions.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-num">04</div>
+          <h3>Portabilité</h3>
+          <p>Gérez vos services et transferts sans stress.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Envoyez une demande et on revient vers vous.</p>
+      </div>
+
+      <form class="contact" id="contactForm">
+        <div class="row">
+          <label>
+            Nom
+            <input type="text" name="name" placeholder="Votre nom" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="vous@exemple.com" required />
+          </label>
+        </div>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Dites-nous ce dont vous avez besoin" required></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Envoyer</button>
+        <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Tunisie Télécom</span>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Accueil</a>
+        <a href="#offres">Offres</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-copy">© <span id="year"></span> — Landing statique (HTML/CSS/JS)</div>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-panel" role="document">
+      <div class="modal-head">
+        <h3>Espace client</h3>
+        <button class="icon-btn" type="button" id="closeModalBtn" aria-label="Fermer">✕</button>
+      </div>
+      <p class="modal-sub">Démo UI — aucun login n’est effectué.</p>
+
+      <form class="modal-form" id="loginForm">
+        <label>
+          Identifiant
+          <input type="text" name="username" placeholder="ex: tunis2026" required />
+        </label>
+        <label>
+          Mot de passe
+          <input type="password" name="password" placeholder="••••••••" required />
+        </label>
+        <button class="btn btn-primary" type="submit">Se connecter</button>
+        <div class="form-note" id="loginNote" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
